@@ -10,4 +10,9 @@ class Employee {
         this.department = department;
         this.salary = salary;
     }
+
+    public String getName() { return name; }
+    public int getAge() { return age; }
+    public String getDepartment() { return department; }
+    public double getSalary() { return salary; }
 }
