@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.List;
+
 class Employee {
     private String name;
     private int age;
@@ -15,4 +18,15 @@ class Employee {
     public int getAge() { return age; }
     public String getDepartment() { return department; }
     public double getSalary() { return salary; }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        List<Employee> employeeList = new ArrayList<>();
+        employeeList.add(new Employee("Alice", 25, "HR", 50000.0));
+        employeeList.add(new Employee("Bob", 35, "IT", 75000.0));
+        employeeList.add(new Employee("Charlie", 40, "IT", 80000.0));
+        employeeList.add(new Employee("Diana", 28, "Marketing", 55000.0));
+        employeeList.add(new Employee("Edward", 45, "Finance", 90000.0));
+    }
 }
