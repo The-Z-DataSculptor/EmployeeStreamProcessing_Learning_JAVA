@@ -49,5 +49,15 @@ public class Main {
 
         System.out.println("\n--- Average Salary ---");
         System.out.println("Average Salary: $" + averageSalary);
+
+        List<String> olderEmployeeLabels = employeeList.stream()
+                .filter(emp -> emp.getAge() > 30)
+                .map(makeLabelFunction)
+                .collect(Collectors.toList());
+
+        System.out.println("\n--- Employees Older Than 30 ---");
+        for (String label : olderEmployeeLabels) {
+            System.out.println(label);
+        }
     }
 }
