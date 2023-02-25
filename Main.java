@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Function;
 
 class Employee {
     private String name;
@@ -28,5 +29,7 @@ public class Main {
         employeeList.add(new Employee("Charlie", 40, "IT", 80000.0));
         employeeList.add(new Employee("Diana", 28, "Marketing", 55000.0));
         employeeList.add(new Employee("Edward", 45, "Finance", 90000.0));
+
+        Function<Employee, String> makeLabelFunction = emp -> emp.getName() + " - " + emp.getDepartment();
     }
 }
