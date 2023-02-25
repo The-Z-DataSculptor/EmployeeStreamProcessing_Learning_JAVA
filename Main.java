@@ -41,5 +41,13 @@ public class Main {
         for (String label : employeeLabels) {
             System.out.println(label);
         }
+
+        double averageSalary = employeeList.stream()
+                .mapToDouble(emp -> emp.getSalary())
+                .average()
+                .orElse(0.0);
+
+        System.out.println("\n--- Average Salary ---");
+        System.out.println("Average Salary: $" + averageSalary);
     }
 }
