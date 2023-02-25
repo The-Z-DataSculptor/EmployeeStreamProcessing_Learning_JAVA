@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
+import java.util.stream.Collectors;
 
 class Employee {
     private String name;
@@ -31,5 +32,14 @@ public class Main {
         employeeList.add(new Employee("Edward", 45, "Finance", 90000.0));
 
         Function<Employee, String> makeLabelFunction = emp -> emp.getName() + " - " + emp.getDepartment();
+
+        List<String> employeeLabels = employeeList.stream()
+                .map(makeLabelFunction)
+                .collect(Collectors.toList());
+
+        System.out.println("--- Employee Labels (Name - Department) ---");
+        for (String label : employeeLabels) {
+            System.out.println(label);
+        }
     }
 }
